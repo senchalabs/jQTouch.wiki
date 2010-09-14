@@ -1,6 +1,6 @@
 <p><em>A quick summary of changes between betas.</em></p>
 
-<h1>Upgrading from beta 1 to beta 2</h1>
+<h2>Upgrading from beta 1 to beta 2</h2>
 
 <p>First, download the new code and replace your <tt>jqtouch/</tt> and <tt>themes/</tt> directories. Then, take a quick peek at Animations, PublicObject, and Extensions to get a good overview of the new features.</p>
 
