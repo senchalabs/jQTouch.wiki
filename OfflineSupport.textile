@@ -34,7 +34,7 @@ themes/jqt/img/whiteButton.png
 themes/jqt/theme.min.css
 </pre>
 
-<p>Also, the manifest must be served with a MIME type of <tt>text/cache-manifest</tt>, which you can accomplish on most servers with a <tt>.htaccess</tt> directive:</p>
+<p>Also, the manifest <em>must</em> be served with a MIME type of <tt>text/cache-manifest</tt>, which you can accomplish on most servers with a <tt>.htaccess</tt> directive:</p>
 
 <pre>AddType text/cache-manifest .manifest</pre>
 
@@ -42,4 +42,4 @@ themes/jqt/theme.min.css
 
 <pre><html manifest="sample.manifest"></pre>
 
-<p>jQTouch comes with an offline debugger extension, jqt.offline.js. Simply include file this after you include jQTouch and it will log all manifest events to the console. It is recommended to set fullscreen: false when initializing jQTouch, and enabling the console in Settings > Safari > Developer.</p>
+<p>jQTouch comes with an <a href="http://wiki.github.com/senchalabs/jQTouch/extensions" title="Extensions - jQTouch - GitHub">offline debugger extension</a>, <tt>jqt.offline.js</tt>. Simply include file this after you include jQTouch and it will log all manifest events to the console. It is recommended to set <tt>fullscreen: false</tt> when initializing jQTouch, and enabling the console in Settings > Safari > Developer.</p>
