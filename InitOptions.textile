@@ -1,0 +1,73 @@
+
+<p><em>jQTouch Initialization Options</em></p>
+
+<p><strong>option:</strong> <tt>default</tt></p>
+
+<ul>
+    <li>
+        <strong>addGlossToIcon:</strong> <tt>true</tt> - Set to <tt>false</tt> to prevent automatic glossy button effect on icon.
+    </li>
+    <li>
+        <strong>backSelector:</strong> <tt>'.back, .cancel, .goback'</tt> - A CSS selector for back links/buttons. When clicked, the page history goes back one, automatically reversing whichever entrance animation was used.
+    </li>
+    <li>
+        <strong>cacheGetRequests: (New!)</strong> <tt>true</tt> — Automatically caches GET requests, so subsequent clicks reference the already loaded data.
+    </li>
+    <li>
+        <strong>cubeSelector: (New!)</strong> <tt>'.cube'</tt> — Link selector for a cube animation.
+    </li>
+    <li>
+        <strong>dissolveSelector: (New!)</strong> <tt>'.dissolve'</tt> — Link selector for a dissolve animation.
+    </li>
+    <li>
+        <strong>fadeSelector: (New!)</strong> '.fade' — Link selector for a fade animation.
+    </li>
+    <li>
+        <strong>fixedViewport:</strong> <tt>true</tt> - Removes the user's ability to scale the page. Ensures the site behaves more like an application.
+    </li>
+    <li>
+        <strong>flipSelector:</strong> <tt>'.flip'</tt> - Link selector for a 3d flip animation.
+    </li>
+    <li>
+        <strong>formSelector:</strong> <tt>'form'</tt> - Sets which forms are automatically submitted via Ajax.
+    </li>
+    <li>
+        <strong>fullScreen:</strong> <tt>true</tt> - The website will become a fullscreen application when saved to a user's home screen. Set to <tt>false</tt> to disable.
+    </li>
+    <li>
+        <strong>fullScreenClass:</strong> <tt>'fullscreen'</tt> - Adds a class to the <tt>&lt;body&gt;</tt> when running in full-screen mode, to allow for easy detection and styling. Set to <tt>false</tt> to disable.
+    </li>
+    <li>
+        <strong>icon:</strong> <tt>false</tt> - Sets the home screen icon for the application. To use, pass a string path for a 57x57px PNG. Ex: <tt>icon: 'images/appicon.png'</tt>
+    </li>
+    <li>
+        <strong>initializeTouch:</strong> <tt>'a, .touch'</tt> - Selector for items which are automatically given expanded touch events. This makes ordinary links more responsive and provides trigger events like <tt>swipe</tt>
+    </li>
+    <li>
+        <strong>popSelector: (New!)</strong> <tt>'.pop'</tt> - Link selector for a pop animation.
+    </li>
+    <li>
+        <strong>preloadImages:</strong> <tt>false</tt> - Pass an array of image paths to load them before page loads. Ex: <tt>['images/link_over.png', 'images/link_select.png']</tt>
+    </li>
+    <li>
+        <strong>slideSelector:</strong> <tt>'body &gt; * &gt; ul li a'</tt> - Link selector for the default slide-left transition. By default applies to all links within an unordered list. Accepts any jQuery-capable selector <tt>'li &gt; a, a:not(.dontslide)'</tt>, etc.
+    </li>
+    <li>
+        <strong>slideupSelector:</strong> <tt>'.slideup'</tt> - Link selector for a slide up animation.
+    </li>
+    <li>
+        <strong>startupScreen: (New! 3.0 only)</strong> null - Pass a string path to a 320px x 460px startup screen for full screen apps.
+    </li>
+    <li>
+        <strong>statusBar:</strong> <tt>'default'</tt> - Styles the status bar when running as a fullscreen app. Other options are <tt>black</tt>, and <tt>black-translucent</tt>.
+    </li>
+    <li>
+        <strong>submitSelector: (New!)</strong> <tt>'.submit'</tt> - Selector which, when clicked, will submit its parent form (and close keyboard if open).
+    </li>
+    <li>
+        <strong>swapSelector: (New!)</strong> <tt>'.swap'</tt> — Link selector for 3d swap animation.
+    </li>
+    <li>
+        <strong>useAnimations: (New!)</strong> <tt>true</tt> — Set to <tt>false</tt> to disable all animations.
+    </li>
+</ul>
