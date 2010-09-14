@@ -30,7 +30,7 @@ jQT.goBack(); // Goes back 1 page in history
 
 <h3>addAnimation( animation:Object )</h3>
 
-<p>Allows the author to dynamically add custom page animations. For more information, see Animations.</p>
+<p>Allows the author to dynamically add custom page animations. For more information, see [[Animations]].</p>
 
 <p>Example:</p>
 
