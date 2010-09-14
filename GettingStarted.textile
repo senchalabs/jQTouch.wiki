@@ -4,7 +4,7 @@
 
 <h3>1. Add Scripts</h3>
 
-<p>jQTouch currently uses jQuery 1.3.2, which can be loaded dynamically from Google Code. In the <head> of your document, insert the following:</p>
+<p>jQTouch currently uses jQuery 1.3.2, which can be loaded dynamically from Google Code. In the header of your document, insert the following:</p>
 
 <pre>
 <script type="text/javascript" src="http://www.google.com/jsapi"></script>
