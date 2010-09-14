@@ -14,7 +14,7 @@
 <ul>
 <li><strong>Location</strong> Provides access to geo-location features in iPhone 3.0. See demos/ext_location for usage.</li>
 <li><strong>Floaty</strong> Allows the user to create a "floaty" bar. See demos/ext_floaty for usage.</li>
-<li><strong>Offline</strong> A JS debugger for offline capable apps. See also: OfflineSupport</li>
+<li><strong>Offline</strong> A JS debugger for offline capable apps. See also: [[OfflineSupport]]</li>
 <li><strong>Autotitles</strong> Auto set the title in the toolbar from referrer</li> 
 </ul>
 
