@@ -1,0 +1,5 @@
+<p><em>Wishlist of possible extensions</em></p>
+
+<ul>
+    <li>Button to clear text inputs</li>    
+</ul>
