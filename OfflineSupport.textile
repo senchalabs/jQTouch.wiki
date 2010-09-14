@@ -34,7 +34,7 @@ themes/jqt/img/whiteButton.png
 themes/jqt/theme.min.css
 </pre>
 
-<p>Also, the manifest must be served with a MIME type of text/cache-mainfest, which you can accomplish on most servers with a .htaccess directive:</p>
+<p>Also, the manifest must be served with a MIME type of <tt>text/cache-manifest</tt>, which you can accomplish on most servers with a <tt>.htaccess</tt> directive:</p>
 
 <pre>AddType text/cache-manifest .manifest</pre>
 
