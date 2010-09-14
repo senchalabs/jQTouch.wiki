@@ -1,6 +1,6 @@
 <p><em>Extending jQTouch with extra functionality</em></p>
 
-<h1>Extensions (beta)</h1>
+<h2>Extensions (beta)</h2>
 
 <p>Extensions allow any developer to easily extend jQTouch with additional functionality. Including an extension is easy, simply include it in the <head> of your document, after including the base jQTouch script:</p>
 
