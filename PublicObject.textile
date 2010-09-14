@@ -1,7 +1,6 @@
-
 <p><em>Manipulating jQTouch directly with Javascript</em></p>
 
-<h1>Public Functions</h1>
+<h2>Public Functions</h2>
 
 <p>jQTouch returns a public object when initialized, which can be assigned to a variable (in this case, the variable name is "jQT"):</p>
 
