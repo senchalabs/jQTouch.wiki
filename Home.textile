@@ -1,3 +1,5 @@
+<h1>jQTouch</h1>
+
 <h2>Create powerful mobile apps with just HTML, CSS, and jQuery.</h2>
 
 <p>jQTouch is a jQuery plugin with native animations, automatic navigation, and themes for mobile WebKit browsers like iPhone, Nexus One, and Palm Pre.</p>
@@ -11,7 +13,6 @@
     <li>Easily allow apps to run in fullscreen mode with custom icons and startup screens</li>
     <li>The power of jQuery to build AJAX applications</li>
     <li>New demos: Clock and Todo</li>
-    <li>Source code and issue tracking on github.</li>
 </ul>
 
 <p><a href="http://github.com/senchalabs/jQTouch/archives/master" title="Secure source code hosting and collaborative development - GitHub">Source code</a>, <a href="http://github.com/senchalabs/jQTouch/issues" title="Issues - senchalabs/jQTouch - GitHub">issue tracking</a>, and <a href="http://wiki.github.com/senchalabs/jQTouch/" title="Home - jQTouch - GitHub">documentation</a> are available on github.</p>
@@ -34,4 +35,4 @@
 
 <p>Special thanks to <a href="http://pinchzoom.com/" title="pinch/zoom // mobile &amp; web applications">pinch/zoom</a>.</p>
 
-<p>(c) 2009 by jQTouch project members. See LICENSE.txt for license.</p>
+<p>(c) 2009 by jQTouch project members.<br/>See LICENSE.txt for license.</p>
