@@ -1,0 +1,37 @@
+<p><em>Using different styles within jQTouch.</em></p>
+
+<h2>Core</h2>
+
+<p>jQTouch requires one basic theme to make page transitions work which is very small and located in css/jqtouch.css. One could use just the core CSS file to build a completely custom UI.</p>
+
+<h2>Themes</h2>
+
+<p>Themes are additional CSS files which provide native-looking styles, mostly centered around the iPhone OS. Themes included are: Apple (looking like the iPhone), and jQT (custom style based on Apple, but darker, more universal looking).</p>
+
+<h3>Classes and Structure</h3>
+
+<p>Most importantly, jQTouch takes any direct descendent under the <tt>&lt;body&gt;</tt> and converts it into a full-screen panel that can be animated in/out. Typically, one uses a series of <tt>&lt;div&gt;</tt>s that make up your app's various screens, often with <tt>&lt;ul&gt;</tt>s within to represent list. A simple list menu looks like:</p>
+
+<pre>
+<div id="demolist">
+    <div class="toolbar">
+        <h1>Demo List</h1>
+        <a class="back" href="#">Back</a>
+    </div>
+    <h4>Options</h4>
+    <ul class="rounded">
+        <li><a href="#item1">Item 1</a></li>
+        <li><a href="#item2">Item 2</a></li>
+        <li><a href="#item3">Item 3</a></li>
+    </ul>
+</div>
+</pre>
+
+<p>Simple classes can be added to <tt>&lt;ul&gt;</tt> elements to change their style, such as:</p>
+
+<ul>
+    <li>edgetoedge</li>
+    <li>plastic</li>
+    <li>metal</li>
+    <li>form</li>
+</ul>
