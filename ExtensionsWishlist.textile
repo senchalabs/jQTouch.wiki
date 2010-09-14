@@ -1,5 +1,7 @@
 <p><em>Wishlist of possible extensions</em></p>
 
 <ul>
-    <li>Button to clear text inputs</li>    
+    <li>Button to clear text inputs</li>
+    <li>two-panel layout widget (sidebar, main content), iPad style</li>
+    <li>pop-up menu widget</li> 
 </ul>
