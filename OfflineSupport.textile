@@ -1,6 +1,6 @@
 <p><em>Quick tips on making jQTouch offline-capable</em></p>
 
-<h1>Offline Support</h1>
+<h3>Offline Support</h3>
 
 <p>Using HTML5's Cache Manifest feature, it is possible to make jQTouch sites/apps run offline.</p>
 
