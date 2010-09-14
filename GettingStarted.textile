@@ -1,6 +1,6 @@
 <p><em>Installing and initializing jQTouch</em></p>
 
-<p><a href="http://github.com/senchalabs/jQTouch/archives/master" title="Secure source code hosting and collaborative development - GitHub">Download a copy of jQTouch from GitHub.</a></p>
+<p><a href="http://github.com/senchalabs/jQTouch/archives/master" title="Secure source code hosting and collaborative development - GitHub">Download a copy of jQTouch from GitHub</a>.</p>
 
 <h3>1. Add Scripts</h3>
 
