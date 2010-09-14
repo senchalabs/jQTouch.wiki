@@ -25,8 +25,6 @@
 
 <p><a href="http://peepcode.com/products/jqtouch" title="Meet jQTouch | PeepCode Screencasts for Web Developers and Alpha Geeks">PeepCode did a screencast</a> ($9), as well as a <a href="http://blog.peepcode.com/tutorials/2009/jqtouch-cheat-sheet" title="jQTouch Cheat Sheet | Free PeepCode Blog">cheat sheet</a>, which have been helpful to many people.</p>
 
-<p><a href="http://inspiringpixel.com/inspirati/vidcast/doctype-8-jqtouch-and-mobile-design/478/">Doctype also has a screencast</a>, as well as some simple tips for mobile design.</p>
-
 <h3>Credits</h3>
 
 <p>Created by <a href="http://www.davidkaneda.com/" title="9-Bits">David Kaneda</a>.</p>
