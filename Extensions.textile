@@ -5,8 +5,8 @@
 <p>Extensions allow any developer to easily extend jQTouch with additional functionality. Including an extension is easy, simply include it in the <head> of your document, after including the base jQTouch script:</p>
 
 <pre>
-    <script src="jqtouch/jqtouch.js" type="application/x-javascript" charset="utf-8"></script>
-    <script src="extensions/jqt.location.js" type="application/x-javascript" charset="utf-8"></script>
+<script src="jqtouch/jqtouch.js" type="application/x-javascript" charset="utf-8"></script>
+<script src="extensions/jqt.location.js" type="application/x-javascript" charset="utf-8"></script>
 </pre>
 
 <h3>Included Extensions</h3>
@@ -57,6 +57,7 @@ $(document).ready(function(){
     var jQT = new $.jQTouch();
     jQT.addOne();
     jQT.addOne(); 
+
     console.log(jQT.getCount()); // 2
 });
 </pre>
