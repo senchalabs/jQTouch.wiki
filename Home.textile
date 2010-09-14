@@ -1,6 +1,3 @@
-
-<h1>jQTouch</h1>
-
 <h2>Create powerful mobile apps with just HTML, CSS, and jQuery.</h2>
 
 <p>jQTouch is a jQuery plugin with native animations, automatic navigation, and themes for mobile WebKit browsers like iPhone, Nexus One, and Palm Pre.</p>
