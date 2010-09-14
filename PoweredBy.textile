@@ -1,0 +1,10 @@
+<p><em>A directory of sites and applications using jQTouch.</em></p>
+
+<h2>Powered by jQTouch</h2>
+
+<p>Please add any sites or apps that you'd like to show off in the comments below. Make sure to include your name and a link to the site. I'll be taking a few of my favorites and adding them up here. We also keep a live stream of featured sites on <a href="http://blog.jqtouch.com/" title="The jQTouch Blog">our blog</a>.</p>
+
+<ul>
+    <li><a href="http://silentconversation.com/cod/" title="COD">Circle of Death</a> -- Fantastic remake of the classic drinking game (otherwise known as Kings) using some great CSS3 transforms.</li>
+    <li><a href="http://blog.jqtouch.com/post/195835850/hippo-imdb" title="The jQTouch Blog">Hippo</a> -- Very comprehensive IMDB search app. Not yet released.</li>
+</ul>
