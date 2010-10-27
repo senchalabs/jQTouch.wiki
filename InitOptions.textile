@@ -1,4 +1,3 @@
-
 <p><em>jQTouch Initialization Options</em></p>
 
 <p><strong>option:</strong> <tt>default</tt></p>
@@ -41,7 +40,7 @@
         <strong>icon:</strong> <tt>false</tt> - Sets the home screen icon for the application. To use, pass a string path for a 57x57px PNG. Ex: <tt>icon: 'images/appicon.png'</tt>
     </li>
     <li>
-        <strong>initializeTouch:</strong> <tt>'a, .touch'</tt> - Selector for items which are automatically given expanded touch events. This makes ordinary links more responsive and provides trigger events like <tt>swipe</tt>
+        <strong>touchSelector:</strong> <tt>'a, .touch'</tt> - Selector for items which are automatically given expanded touch events. This makes ordinary links more responsive and provides trigger events like <tt>swipe</tt>
     </li>
     <li>
         <strong>popSelector: (New!)</strong> <tt>'.pop'</tt> - Link selector for a pop animation.
@@ -70,4 +69,5 @@
     <li>
         <strong>useAnimations: (New!)</strong> <tt>true</tt> — Set to <tt>false</tt> to disable all animations.
     </li>
+<li><strong>useFastTouch: (Experimental)</strong> <tt>true</tt> — removes slight onClick delay when tapping a link</li>
 </ul>
