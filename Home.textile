@@ -7,7 +7,7 @@
 <ul>
     <li><a href="http://wiki.github.com/senchalabs/jQTouch/gettingstarted" title="GettingStarted - jQTouch - GitHub">Easy to install</a>. Get up and running in a few minutes.</li>
     <li><a href="http://wiki.github.com/senchalabs/jQTouch/initoptions" title="InitOptions - jQTouch - GitHub">Entirely customizable</a> with selector options</li>
-    <li><a href="http://wiki.github.com/senchalabs/jQTouch/themingstyling" title="ThemingStyling - jQTouch - GitHub">Theme support</a>, including default Apple and jQTouch custom themes</li>
+    <li><a href="http://wiki.github.com/senchalabs/jQTouch/Markup,-Theming-and-Styling" title="Markup, Theming and Styling - jQTouch - GitHub">Theme support</a>, including default Apple and jQTouch custom themes</li>
     <li><a href="http://wiki.github.com/senchalabs/jQTouch/callbackevents" title="CallbackEvents - jQTouch - GitHub">Callback functions</a> throughout, including swipe and orientation change detection</li>
     <li>Page history management and CSS3 page transitions, including 3d flip</li>
     <li>Easily allow apps to run in fullscreen mode with custom icons and startup screens</li>
