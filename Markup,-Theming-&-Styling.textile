@@ -35,3 +35,22 @@
     <li>metal</li>
     <li>form</li>
 </ul>
+
+<p>In the default themes you can also add the class of <em>arrow</em> to a list item to add a chevron character on the right:</p>
+
+<pre>
+<ul class="plastic">
+<li class="arrow"><a href="#item1">Item 1</a></li>
+</ul>
+</pre>
+
+<h3>External Links</h3>
+
+<p>To create a link to an external URL, use either the <tt>rel</tt> or <tt>target</tt> attributes:</p>
+
+<pre>
+<ul class="plastic">
+<li><a href="http://example.com/" rel="external">Item 1</a></li>
+<li><a href="http://example.com/example/" target="_blank">Item 2</a></li>
+</ul>
+</pre>
