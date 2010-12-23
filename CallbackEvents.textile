@@ -30,7 +30,7 @@ $(function(){
 
 <h3>Touch Events</h3>
 
-<p>Touch events will only trigger on items which are initialized, either automatically via the <a href="http://wiki.github.com/senchalabs/jQTouch/initoptions">initialization function</a> (<tt>touchSelector: 'a, .touchable', slideSelector: 'a.slide'</tt>).</p>
+<p>Touch events will only trigger on items which are initialized, either automatically via the <a href="http://wiki.github.com/senchalabs/jQTouch/initoptions">initialization function</a> (<tt>touchSelector: 'a, .touch', slideSelector: 'a.slide'</tt>).</p>
 
 <pre>
 $(function(){
