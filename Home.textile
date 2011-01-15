@@ -9,7 +9,7 @@
     <li><a href="http://wiki.github.com/senchalabs/jQTouch/initoptions" title="InitOptions - jQTouch - GitHub">Entirely customizable</a> with selector options</li>
     <li><a href="http://wiki.github.com/senchalabs/jQTouch/Markup,-Theming-and-Styling" title="Markup, Theming and Styling - jQTouch - GitHub">Theme support</a>, including default Apple and jQTouch custom themes</li>
     <li><a href="http://wiki.github.com/senchalabs/jQTouch/callbackevents" title="CallbackEvents - jQTouch - GitHub">Callback functions</a> throughout, including swipe and orientation change detection</li>
-    <li><a href="http://wiki.github.com/senchalabs/jQTouch/functions>Functions Reference</a></li>
+    <li><a href="http://wiki.github.com/senchalabs/jQTouch/functions">Functions Reference</a></li>
     <li>Easily allow apps to run in fullscreen mode with custom icons and startup screens</li>
     <li>The power of jQuery to build AJAX applications</li>
     <li>New demos: Clock and Todo</li>
