@@ -33,4 +33,4 @@
 
 <p>Special thanks to <a href="http://pinchzoom.com/" title="pinch/zoom // mobile &amp; web applications">pinch/zoom</a>.</p>
 
-<p>(c) 2009 by jQTouch project members.<br/>See LICENSE.txt for license.</p>
+<p>(c) 2009-2011 by jQTouch project members.<br/>See LICENSE.txt for license.</p>
