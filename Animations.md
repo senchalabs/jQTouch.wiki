@@ -2,7 +2,7 @@
 
 <h2>Animations</h2>
 
-<p>By default, jQTouch comes with 8 page animations: slide, slideup, dissolve, fade, flip, pop, swap, and cube. The links which cause these animations to occur can be customized via their corresponding initialization options (default values shown below):</p>
+<p>By default, jQTouch comes with 8 page animations: (slideleft,slideright), slideup, dissolve, fade, (flipleft,flipright), pop, swapleft, and (cubeleft,cuberight). The links which cause these animations to occur can be customized via their corresponding initialization options (default values shown below):</p>
 
 <ul>
     <li><strong>slideSelector:</strong> 'body > * > ul li a'</li>
