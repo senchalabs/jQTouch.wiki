@@ -60,3 +60,5 @@
         });
     });
 </pre>
+
+<p>Note that the custom events will only be available after jQTouch runs its document.ready callback, so you need to bind your events after that. One approach is to use $(document).bind('ready',...) which jQuery says will run after $(document).ready(...) callbacks. </p>
