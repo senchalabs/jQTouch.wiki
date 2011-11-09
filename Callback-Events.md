@@ -42,8 +42,4 @@ Data passed:
 Where:
 
 * **NODE** is the DOM node that represents the page inserted, i.e.:  
-` 
-...
-$body.trigger('pageInserted', {page: $node.appendTo($body)}); 
-...
-`
+`$body.trigger('pageInserted', {page: $node.appendTo($body)});`
