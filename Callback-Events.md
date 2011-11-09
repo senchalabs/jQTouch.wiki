@@ -8,9 +8,9 @@
 * pageAnimationEnd
 * pageInserted
 
-## pageAnimationStart ( ~ line num: 179 )
+## pageAnimationStart
 
-Called before the animation sequence has begun when loading a new page. Line num: ~179
+Function called before the animation sequence has begun when loading a new page. Line num: ~179
 
 Passed:  
 `{ direction: BROWSE_DIRECTION }`
@@ -21,7 +21,7 @@ Where:
 
 
 ## pageAnimationEnd
-Called after the animation sequence has ended and a new page has loaded. Line num: ~254
+Function called after the animation sequence has ended and a new page has loaded. Line num: ~254
 
 Data passed:  
 ` { direction: BROWSE_DIRECTION, animation: ANIMATION } `  
@@ -32,3 +32,18 @@ Where:
 * **ANIMATION** is a string representing the type of animations to use. Animation types are: 'slide','flip','slideup','swap','cube','pop','dissolve','fade','back' or blank for no transition animation.  
 
 
+## pageInserted
+
+Function called after a 'page' is inserted into the DOM. Line num: ~402
+
+Data passed:  
+` { page: NODE } `  
+
+Where:
+
+* **NODE** is the DOM node that represents the page inserted, i.e.:  
+` 
+...
+$body.trigger('pageInserted', {page: $node.appendTo($body)}); 
+...
+`
