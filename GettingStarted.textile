@@ -37,5 +37,5 @@ $.jQTouch({
     <li><a href="http://wiki.github.com/senchalabs/jQTouch/initoptions" title="InitOptions - jQTouch - GitHub">Initialization Options</a> - Overview of all basic capabilities, including navigation, viewport control, and image preloading.</li>
     <li><a href="http://wiki.github.com/senchalabs/jQTouch/callbackevents" title="CallbackEvents - jQTouch - GitHub">Callback Events</a> - How to receive notifications from jQTouch.</li>
     <li>Building Fullscreen Applications? - Extended details about creating full-screen iPhone web apps.</li>
-    <li>Using Ajax? - A wide array of methods to load dynamic data and render on the fly.</li>
+    <li>Using Ajax - A wide array of methods to load dynamic data and render on the fly.</li>
 </ul>
