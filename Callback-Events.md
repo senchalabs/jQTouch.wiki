@@ -1,40 +1,33 @@
-**Accurate for:**  
-> $Revision: 166 $  
-> $Date: Tue Mar 29 01:24:46 EDT 2011 $  
-
-**Callbacks available:**
-
 * pageAnimationStart
 * pageAnimationEnd
 * pageInserted
 
 ## pageAnimationStart
 
-Function called before the animation sequence has begun when loading a new page. Line num: ~179
+Function called before the animation sequence has begun when starting to navigate to a new page.
 
 Passed:  
-`{ direction: BROWSE_DIRECTION }`
+`{ direction: DIRECTION }`
 
 Where:  
 
-* **BROWSE_DIRECTION** is '_in_' or '_out_';
+* **DIRECTION** is '_in_' or '_out_';
 
 
 ## pageAnimationEnd
-Function called after the animation sequence has ended and a new page has loaded. Line num: ~254
+Function called after the animation sequence has ended and a new page has loaded.
 
-Data passed:  
-` { direction: BROWSE_DIRECTION, animation: ANIMATION } `  
+Passed:  
+` { direction: DIRECTION, animation: ANIMATION } `  
 
 Where:
 
-* **BROWSE_DIRECTION** is either '_in_' or '_out_';  
+* **DIRECTION** is either '_in_' or '_out_';  
 * **ANIMATION** is a string representing the type of animations to use. Animation types are: 'slide','flip','slideup','swap','cube','pop','dissolve','fade','back' or blank for no transition animation.  
-
 
 ## pageInserted
 
-Function called after a 'page' is inserted into the DOM. Line num: ~402
+Function called after a view is inserted into the DOM.
 
 Data passed:  
 ` { page: NODE } `  
