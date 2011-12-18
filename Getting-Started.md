@@ -1,5 +1,3 @@
-Installing and initializing jQTouch
-
 [Download a copy of jQTouch from GitHub](http://github.com/senchalabs/jQTouch/archives/master)
 
 <h3>1. Add Scripts and links to your HTML</h3>
