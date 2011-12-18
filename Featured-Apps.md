@@ -1,1 +1,1 @@
-Please check out [our blog](http://blog.jqtouch.com/) and [Twitter account](http://www.twitter.com) for featured apps. You may submit your app to be featured [here](http://blog.jqtouch.com/submit/).
+Please check out [our blog](http://blog.jqtouch.com/) and [Twitter account](https://twitter.com/#!/jqtouch) for featured apps. You may submit your app to be featured [here](http://blog.jqtouch.com/submit/).
