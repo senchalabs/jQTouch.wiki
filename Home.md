@@ -1,8 +1,8 @@
 ### Documentation & Resources
 
 #### Getting Started
-* [Installation](Getting-Started)
-* [Initialization Options](Initialization-Options)
+* [Installation](./Getting-Started)
+* [Initialization Options](./Initialization-Options)
 * [Animations](Animations)
 
 #### Advanced Topics
