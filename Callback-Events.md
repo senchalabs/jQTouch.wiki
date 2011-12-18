@@ -1,38 +1,24 @@
-* pageAnimationStart
-* pageAnimationEnd
-* pageInserted
+Bind events directly to the loading/unloading of views like this:
 
-## pageAnimationStart
+```
+$('#myview').on('pageAnimationStart', function(data) {
+    console.log(data.direction); // in or out
+});
+```
 
-Function called before the animation sequence has begun when starting to navigate to a new page.
+## pageAnimationStart && pageAnimationEnd
 
-Passed:  
-`{ direction: DIRECTION }`
+These functions are called before and after the animation sequence which navigates from one view to another.
 
-Where:  
+Returns **data**
 
-* **DIRECTION** is '_in_' or '_out_';
-
-
-## pageAnimationEnd
-Function called after the animation sequence has ended and a new page has loaded.
-
-Passed:  
-` { direction: DIRECTION, animation: ANIMATION } `  
-
-Where:
-
-* **DIRECTION** is either '_in_' or '_out_';  
-* **ANIMATION** is a string representing the type of animations to use. Animation types are: 'slide','flip','slideup','swap','cube','pop','dissolve','fade','back' or blank for no transition animation.  
+* **data.direction** '_in_' or '_out_';  
+* **data.animation** is a string representing the type of animation being used, like slideleft (default), cuberight, fade, slideup, etc.
 
 ## pageInserted
 
-Function called after a view is inserted into the DOM.
+Function called after a view is inserted into the DOM, typically via AJAX.
 
-Data passed:  
-` { page: NODE } `  
+Returns **data**
 
-Where:
-
-* **NODE** is the DOM node that represents the page inserted, i.e.:  
-`$body.trigger('pageInserted', {page: $node.appendTo($body)});`
+* **data.node** is the DOM node that represents the new view.
