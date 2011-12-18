@@ -16,9 +16,9 @@
 
 ## Additional Links
 
-* [jQTouch homepage](http://www.jqtouch.com)
+* [Project homepage](http://www.jqtouch.com)
 * [jQTouch on Twitter](https://twitter.com/#!/jqtouch)
-* [jQTouch blog](http://blog.jqtouch.com)
+* [Official blog](http://blog.jqtouch.com)
 
 ## External Guides
 
