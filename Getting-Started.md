@@ -22,16 +22,11 @@ Initialize the function before the page onload event. To turn off a feature, sim
 $.jQTouch({
     icon: 'jqtouch.png',
     statusBar: 'black-translucent',
-    preloadImages: [
-        'themes/jqt/img/chevron_white.png',
-        'themes/jqt/img/bg_row_select.gif',
-        'themes/jqt/img/back_button_clicked.png',
-        'themes/jqt/img/button_clicked.png'
-        ]
+    preloadImages: []
 });
 ```
 
 ### 3. Extend
 
-* [Initialization Options] -- Overview of all basic capabilities, including navigation, viewport control, and image preloading.
-* [Callback Events] -- How to receive notifications from jQTouch.
+* [Initialization Options](Initialization Options) -- Overview of all basic capabilities, including navigation, viewport control, and image preloading.
+* [Callback Events](Callback Events) -- How to receive notifications from jQTouch.
