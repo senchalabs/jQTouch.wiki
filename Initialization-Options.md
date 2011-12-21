@@ -34,4 +34,5 @@ var jQT = new jQTouch({
 * **swapSelector:** `'.swap'` -- Link selector for 3d swap animation.
 * **touchSelector:** `'a, .touch'` - Selector for items which are automatically given expanded touch events. This makes ordinary links more responsive and provides trigger events like `swipe`
 * **useAnimations:** `true` -- Set to `false` to disable all animations.
-* **useFastTouch: (Experimental)** `true` -- removes slight onClick delay when tapping a link
+* **useFastTouch: (Experimental)** `true` -- Removes ~350ms onClick delay when tapping a link (use in conjunction with the .tap() event)
+* **useTouchScroll: (Experimental)** `true` -- Adds support for iOS5 scrolling. Set to false to disable.
