@@ -1,7 +1,7 @@
 ### Documentation & Resources
 
 #### Getting Started
-* [Installation](wiki/../Getting-Started)
+* [Installation](wiki/Getting-Started)
 * [Initialization Options](./Initialization-Options)
 * [Animations](./Animations)
 
