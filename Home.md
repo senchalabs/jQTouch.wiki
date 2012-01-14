@@ -1,16 +1,16 @@
 ### Documentation & Resources
 
 #### Getting Started
-* [Installation](wiki/Getting-Started)
-* [Initialization Options](wiki/Initialization-Options)
-* [Animations](wiki/Animations)
+* [Installation](/senchalabs/jQTouch/wiki/Getting-Started)
+* [Initialization Options](/senchalabs/jQTouch/wiki/Initialization-Options)
+* [Animations](/senchalabs/jQTouch/wiki/Animations)
 
 #### Advanced Topics
-* [Callback Events](wiki/Callback-Events)
-* [Public Object](wiki/Public-Object) — With public functions and variables for manipulating jQTouch directly.
-* [Theming](wiki/Theming) — How to style a jQTouch app with CSS, or Sass and Compass.
-* [Extensions](wiki/Extensions) — Some info on the custom extensions in jQTouch, and how to create your own.
-* [Offline Support](wiki/Offline-Support)
+* [Callback Events](/senchalabs/jQTouch/wiki/Callback-Events)
+* [Public Object](/senchalabs/jQTouch/wiki/Public-Object) — With public functions and variables for manipulating jQTouch directly.
+* [Theming](/senchalabs/jQTouch/wiki/Theming) — How to style a jQTouch app with CSS, or Sass and Compass.
+* [Extensions](/senchalabs/jQTouch/wiki/Extensions) — Some info on the custom extensions in jQTouch, and how to create your own.
+* [Offline Support](/senchalabs/jQTouch/wiki/Offline-Support)
 
 ### Additional Links
 * [Project homepage](http://www.jqtouch.com)
