@@ -1,16 +1,16 @@
 ### Documentation & Resources
 
 #### Getting Started
-* [Installation](Getting-Started)
-* [Initialization Options](Initialization-Options)
-* [Animations](Animations)
+* [Installation](/Getting-Started)
+* [Initialization Options](/Initialization-Options)
+* [Animations](/Animations)
 
 #### Advanced Topics
-* [Callback Events](Callback-Events)
-* [Public Object](Public-Object) — With public functions and variables for manipulating jQTouch directly.
-* [Theming](Theming) — How to style a jQTouch app with CSS, or Sass and Compass.
-* [Extensions](Extensions) — Some info on the custom extensions in jQTouch, and how to create your own.
-* [Offline Support](Offline-Support)
+* [Callback Events](/Callback-Events)
+* [Public Object](/Public-Object) — With public functions and variables for manipulating jQTouch directly.
+* [Theming](/Theming) — How to style a jQTouch app with CSS, or Sass and Compass.
+* [Extensions](/Extensions) — Some info on the custom extensions in jQTouch, and how to create your own.
+* [Offline Support](/Offline-Support)
 
 ### Additional Links
 * [Project homepage](http://www.jqtouch.com)
