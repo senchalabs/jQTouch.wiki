@@ -1,0 +1,1 @@
+[Getting Started can be found here](https://github.com/senchalabs/jQTouch/wiki/Getting-Started)
