@@ -1,7 +1,7 @@
 ### Documentation & Resources
 
 #### Getting Started
-* [Installation](/senchalabs/jQTouch/wiki/Getting-Started)
+* [Getting Started/Installation](/senchalabs/jQTouch/wiki/Getting-Started)
 * [Initialization Options](/senchalabs/jQTouch/wiki/Initialization-Options)
 * [Animations](/senchalabs/jQTouch/wiki/Animations)
 
