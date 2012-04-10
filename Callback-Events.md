@@ -1,7 +1,7 @@
 Bind events directly to the loading/unloading of views like this:
 
 ```
-$('#myview').on('pageAnimationStart', function(data) {
+$('#myview').on('pageAnimationStart', function(e, data) {
     console.log(data.direction); // in or out
 });
 ```
