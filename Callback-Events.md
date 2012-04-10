@@ -6,6 +6,16 @@ $('#myview').on('pageAnimationStart', function(e, data) {
 });
 ```
 
+For example, check if a user just entered a page and its transition animation was finished (useful for starting AJAX calls when a page is displayed):
+
+```
+$('#myview').on('pageAnimationEnd', function(e, data) {
+    if (data.direction == 'in') {
+         doSomething();
+    }
+});
+```
+
 ## pageAnimationStart && pageAnimationEnd
 
 These functions are called before and after the animation sequence which navigates from one view to another.
