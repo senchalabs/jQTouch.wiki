@@ -13,7 +13,7 @@
 * [Offline Support](/senchalabs/jQTouch/wiki/Offline-Support)
 
 ### Additional Links
-* [Project homepage](http://www.jqtouch.com)
+* [Project homepage](http://www.jqtjs.com)
 * [jQTouch on Twitter](https://twitter.com/#!/jqtouch)
 * [Official blog](http://blog.jqtouch.com)
 
