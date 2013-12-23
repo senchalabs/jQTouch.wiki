@@ -1,10 +1,8 @@
-After you initialize jQTouch, you can pass in options like this:
-   
-
+Options can be passed to jQT's object constructor:
    
 ```
    
-var jQT = new jQTouch({
+var jQT = new $.jQTouch({
    
    option: value
    
