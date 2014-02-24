@@ -13,7 +13,7 @@
 * [Offline Support](/senchalabs/jQTouch/wiki/Offline-Support)
 
 #### Project Maintenance Topics
-* [Release Process]
+* [Release Process](/senchalabs/jQTouch/wiki/Release-Process)
 
 ### Additional Links
 * [Project homepage](http://www.jqtjs.com)
