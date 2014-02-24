@@ -54,16 +54,17 @@ git push origin master
 Travis-ci will pick it up automatically. Wait until this is completed.
 
 ## Release
-If all tests passed, a release tag (based on the version number defined in package.json) can be created by running:
+If all tests passed, a release tag (based on the version number defined in package.json) can be created by running. After the release tag is created, the archives can be regenerated with the correct name.
 
 ```bash
 grunt git-tag
+grunt dist
 ```
 
 To make it public, perform:
 
 ```bash
-git push --tags  # or, do $ git push origin <<tag name>> if you have tags created locally that should not be pushed.
+git push --tags  # or, do $ git push origin <<tag name>> to avoid local tag being pushed.
 ```
 
 Now, we can create a release in github page and add details.
