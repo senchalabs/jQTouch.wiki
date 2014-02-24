@@ -1,7 +1,7 @@
 ## Test
 A release should be well tested. 
 
-In the minimal, it should build locally (which includes QUnit tests), pass manually testing and green on travis-ci. Archives built by the build process should be manually inspected.
+At the minimal, it should build locally (which includes QUnit tests), pass manually testing and pass travis-ci. Archives built by the local build should be manually inspected.
 
 While we should continue improve test automation, manually testing should always be performed.  
 
@@ -42,10 +42,14 @@ All buttons or links should be tap on. All demo reachable from the main demo sho
 The test should be performed on all theme available from the main demo.
 
 #### Inspect the archives
-The two archives should be untar and unzip and be manually inspected. Demos in the demo archive should be opened. Each files in the dist archive should be opened with a test editor. 
+The two archives should be untar and unzip and be manually inspected. Demos in the demo archive should be opened. Each files in the dist archive should be opened with a text editor. 
 
 #### Travis-ci
-If the release candidate build locally and passes a local test should be pushed to the master branch on github.
+If the release candidate builds locally and passes local test, it should be pushed to the master branch on github.
+
+```bash
+git push origin master
+```
 
 Travis-ci will pick it up automatically. Wait until this is completed.
 
@@ -59,7 +63,6 @@ grunt git-tag
 To make it public, perform:
 
 ```bash
-git push origin master
 git push --tags  # or, do $ git push origin <<tag name>> if you have tags created locally that should not be pushed.
 ```
 
