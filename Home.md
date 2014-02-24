@@ -12,6 +12,9 @@
 * [Extensions](/senchalabs/jQTouch/wiki/Extensions) — Some info on the custom extensions in jQTouch, and how to create your own.
 * [Offline Support](/senchalabs/jQTouch/wiki/Offline-Support)
 
+#### Project Maintenance Topics
+* [Release Process]
+
 ### Additional Links
 * [Project homepage](http://www.jqtjs.com)
 * [jQTouch on Twitter](https://twitter.com/#!/jqtouch)
