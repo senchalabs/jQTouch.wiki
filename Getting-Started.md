@@ -17,7 +17,7 @@ By default, jQTouch uses [Zepto.js](http://zeptojs.com/) which has a similar API
 Initialize the function before the page onload event. To turn off a feature, simply pass a false to the corresponding option in the [initialization options] (Initialization Options).
 
 ```
-var jQT = new $.jQTouch({    // `new` keyword is now mandatory (was optional before rc6).
+var jQT = new $.jQT({    // `new` keyword is now mandatory (was optional before rc6).
     icon: 'jqtouch.png',
     statusBar: 'black-translucent',
     preloadImages: []
