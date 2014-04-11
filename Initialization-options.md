@@ -2,7 +2,7 @@ Options can be passed to jQT's object constructor:
    
 ```
    
-var jQT = new $.jQTouch({    // `new` keyword is now mandatory (was optional before rc6)
+var jQT = new $.jQT({    // `new` keyword is now mandatory (was optional before rc6)
    
    option: value
    
