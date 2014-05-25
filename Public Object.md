@@ -18,14 +18,16 @@
 
 <p>Example: <tt>jQT.goTo('#newpage', 'flip');</tt></p>
 
-<h3>goBack( to:object )</h3>
+<h3>goBack( to:object | n )</h3>
 
-<p>Forces jQTouch to go back to a certain page in the history. You can pass a specific page ID, a number of pages to go back, or nothing to go back one page. If the specified page can not be found, jQTouch will go back one page by default. Example:</p>
+<p>Forces jQTouch to go back to a certain page in the history. You can pass a specific page ID, a number of pages (zero-index) to go back, a negative number will go back to the beginning of the history (-n is the first page in history) or nothing to go back one page. If the specified page can not be found, jQTouch will go back one page by default. Example:</p>
 
 <pre>
-jQT.goBack(2); // Goes back 2 pages in history
-jQT.goBack('#home'); // Goes to #home as long as it's in history
 jQT.goBack(); // Goes back 1 page in history
+jQT.goBack(0); // Goes back 1 page in history
+jQT.goBack(1); // Goes back 2 page in history
+jQT.goBack(-1); // Goes back to the first page in history
+jQT.goBack('#home'); // Goes to #home as long as it's in history
 </pre>
 
 <h3>addAnimation( animation:Object )</h3>
