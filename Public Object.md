@@ -5,9 +5,9 @@
 <p>jQTouch returns a public object when initialized, which can be assigned to a variable (in this case, the variable name is "jQT"):</p>
 
 <pre>
-<script>
+&lt;script>
     var jQT = new $.jQTouch();
-</script>
+&lt;/script>
 </pre>
 
 <p>This public variable has several functions which allow you to directly manipulate jQTouch via Javascript. It is recommended you call these function after the document.ready event. These public functions are:</p>
